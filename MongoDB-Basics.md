@@ -53,11 +53,14 @@ AND and OR Together:
 `db.collection_name.update(CRITERIA, UPDATED_DATA)`- Update document
 
 e.g.
+
 `db.mycol.update({'title':'MongoDB Overview'},{$set:{'title':'New MongoDB Tutorial'}}`
+
 `db.collection_name.save({_id:ObjectId(), NEW_DOC})` 	- Replaces existing document 
 
-###Delete - [Documentation](https://docs.mongodb.com/manual/tutorial/remove-documents/)
+### Delete - [Documentation](https://docs.mongodb.com/manual/tutorial/remove-documents/)
 `db.collection_name.remove(DELETION_CRITERIA)`
+
 `db.collection_name.remove()` – Removes all documents from collection
 
 ## Data Types
