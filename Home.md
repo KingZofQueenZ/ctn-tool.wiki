@@ -4,7 +4,5 @@
 * [Data model](https://github.com/KingZofQueenZ/ctn-tool/wiki/Data-model)
 
 ## Know-How
-
-### MongoDB
-* [Basics](https://github.com/KingZofQueenZ/ctn-tool/wiki/MongoDB-Basics)
+* [MongoDB Basics](https://github.com/KingZofQueenZ/ctn-tool/wiki/MongoDB-Basics)
 
