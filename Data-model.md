@@ -1,0 +1,28 @@
+# Data model
+## Version 1 - 04.12.2017 - Timothy
+## Users
+```
+{
+   _id : ObjectId("534009e4d852427820000002"),
+   firstname : "Hans",
+   name : "Muster",
+   phone : "0791234455",
+   mail : "hans.muster@muster.com"
+}
+```
+## Events
+```
+{
+   _id : ObjectId("534009e4d852427820000002"),
+   name : "WOD 08.12.2017/18:30",
+   description : "Wir trainieren alles!",
+   max_participants : "10",
+   date : new Date("2016-05-18T16:00:00Z"),
+   sign_in : new Date("2016-05-18T15:55:00Z"),
+   sign_out : new Date("2016-05-18T14:00:00Z"),
+   participant_ids : [
+      ObjectId("534009e4d852427820000002"),
+      ObjectId("534009e4d852427820000003")
+   ]
+}
+```
