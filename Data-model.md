@@ -23,7 +23,7 @@
    participant_ids : [
       ObjectId("534009e4d852427820000002"),
       ObjectId("534009e4d852427820000003"),
-      "Probletraining Lukas"
+      "Probetraining Lukas"
    ]
 }
 ```
