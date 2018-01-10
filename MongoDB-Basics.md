@@ -1,3 +1,8 @@
+To start MongoDB: 
+
+net start MongoDB (server)
+C:\Programm Files\MongoDB\Server\3.4\bin\mongo.exe (Client)
+
 ## Overview
 ### Database
 Database is a physical container for collections. Each database gets its own set of files on the file system. A single MongoDB server typically has multiple databases.
