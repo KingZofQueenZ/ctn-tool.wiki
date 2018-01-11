@@ -90,4 +90,97 @@ Another efficient way to use mixins is when a property requires prefixes to work
 }
 ```
 
-### 
+### 3. Extend
+
+The next feature we will look at is code>@extend, which allows you to inherit the CSS properties of one selector to another. This works similarly to the mixins system, but is preferred when we want to create a logical connection between the elements on a page.
+
+Extending should be used when we need similarly styled elements, which still differ in some detail. For example, let's make two dialog buttons - one for agreeing and one for canceling the dialog.
+
+```
+.dialog-button {
+  box-sizing: border-box;
+  color: #ffffff;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.12);
+  padding: 12px 40px;
+  cursor: pointer;
+}
+
+.confirm {
+  @extend .dialog-button;
+  background-color: #87bae1;
+  float: left;
+}
+
+.cancel {
+  @extend .dialog-button;
+  background-color: #e4749e;
+  float: right;
+}
+```
+
+### 4. Nesting
+
+HTML follows a strict nesting structure whereas in CSS it's usually total chaos. With Sass nesting you can organize your stylesheet in a way that resembles the HTML more closely, thus reducing the chance of CSS conflicts.
+
+For a quick example, lets style a list containing a number of links:
+
+```
+ul {
+  list-style: none;
+
+  li {
+    padding: 15px;
+    display: inline-block;
+
+    a {
+      text-decoration: none;
+      font-size: 16px;
+      color: #444;
+    }
+  }
+}
+```
+
+### 5. Operations
+
+With Sass you can do basic mathematical operation right in the stylesheet and it is as simple as applying the appropriate arithmetic symbol.
+
+```
+$width: 800px;
+
+.container { 
+  width: $width;
+}
+
+.column-half {
+  width: $width / 2;
+}
+
+.column-fifth {
+  width: $width / 5;
+}
+```
+
+### 6. Functions
+
+Sass offers a long list of built-in functions. They serve all kinds of purposes including string manipulation, color related operations, and some handy math methods such as random() and round().
+
+To exhibit one of the more simple Sass functions, we will create a quick snippet that utilizes darken($color, $amount) to make an on-hover effect.
+
+```
+$awesome-blue: #2196F3;
+
+a {
+  padding: 10px 15px;
+  background-color: $awesome-blue;
+}
+
+a:hover {
+  background-color: darken($awesome-blue,10%);
+}
+```
+Except the [huge list](http://sass-lang.com/documentation/Sass/Script/Functions.html) of available functions, there is also the options to define your [own](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#function_directives). Sass supports flow control as well, so if you want to, you can create quite complex behaviors.
+
+### Conclusion
+
+[Sass Documentation](http://sass-lang.com/documentation/file.SASS_REFERENCE.html) 
