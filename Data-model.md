@@ -18,7 +18,7 @@ Evt. Passwort (Hash & Salt) falls eigene Implementation
    _id : ObjectId("534009e4d852427820000002"),
    name : "WOD 08.12.2017/18:30",
    description : "Wir trainieren alles!",
-   max_participants : "10",
+   max_participants : 10,
    date : new Date("2016-05-18T16:00:00Z"),
    sign_in : new Date("2016-05-18T15:55:00Z"),
    sign_out : new Date("2016-05-18T14:00:00Z"),
