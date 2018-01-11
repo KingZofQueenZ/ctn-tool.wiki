@@ -73,5 +73,21 @@ Mixins can even accept arguments with the option to set default values. In the b
 .big-red-square {
   @include square(300px, rgb(255,0,0));
 }
+```
+Another efficient way to use mixins is when a property requires prefixes to work in all browsers.
 
 ```
+@mixin transform-tilt() {
+  $tilt: rotate(15deg);
+
+  -webkit-transform: $tilt; /* Ch <36, Saf 5.1+, iOS, An =<4.4.4 */
+      -ms-transform: $tilt; /* IE 9 */
+          transform: $tilt; /* IE 10, Fx 16+, Op 12.1+ */
+}
+
+.frame:hover { 
+  @include transform-tilt; 
+}
+```
+
+### 
