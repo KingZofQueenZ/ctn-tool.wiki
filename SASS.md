@@ -14,8 +14,8 @@ ex.: node-sass style.scss style.css
 
 **Options:**
 
-```-w, --watch                Watch a directory or file /n```
-```-r, --recursive            Recursively watch directories or files```
+```-w, --watch                Watch a directory or file /n
+-r, --recursive            Recursively watch directories or files```
 
 `-o, --output               Output directory`
 
