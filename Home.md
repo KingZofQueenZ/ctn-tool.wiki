@@ -6,4 +6,5 @@
 
 ## Know-How
 * [MongoDB Basics](https://github.com/KingZofQueenZ/ctn-tool/wiki/MongoDB-Basics)
+* [Angular Heroes](https://github.com/KingZofQueenZ/ctn-tool/wiki/Angular-Heros)
 
