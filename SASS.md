@@ -28,6 +28,8 @@ ex.: node-sass style.scss style.css
 
 ## Tutorial
 
+[Sass-Tutorial](https://tutorialzine.com/2016/01/learn-sass-in-15-minutes)
+
 ### 1. Variables
 
 Variables in Sass work in a similar fashion to the those in any programming language, including principals such as data types and scope. When defining a variable we store inside it a certain value, which usually is something that will often reoccur in the CSS like a palette color, a font stack or the whole specs for a cool box-shadow.
@@ -48,4 +50,28 @@ div.container {
   width: 100%;
   box-shadow: $box-shadow-bottom-only;
 }
+```
+
+### 2. Mixins
+
+You can think of mixins as a simplified version of constructor classes in programming languages - you can grab a whole group of CSS declarations and re-use it wherever you want to give and element a specific set of styles.
+
+Mixins can even accept arguments with the option to set default values. In the below example we define a square mixin, and then use it to create squares of varying sizes and colors.
+
+
+```
+@mixin square($size, $color) {
+  width: $size;
+  height: $size;
+  background-color: $color;
+}
+
+.small-blue-square {
+  @include square(20px, rgb(0,0,255));
+}
+
+.big-red-square {
+  @include square(300px, rgb(255,0,0));
+}
+
 ```
