@@ -8,6 +8,7 @@ npm install -g node-sass
 
 ## How to use
 node-sass [options] <input> [output]
+
 ex.: node-sass style.scss style.css
 
 ***
