@@ -15,7 +15,8 @@ ex.: node-sass style.scss style.css
 
 **Options:**
 
-`-w, --watch - Watch a directory or file /n`
+```
+-w, --watch - Watch a directory or file /n`
 
 `-r, --recursive - Recursively watch directories or files`
 
@@ -26,6 +27,7 @@ ex.: node-sass style.scss style.css
 `--indent-width - Indent width; number of spaces or tabs (maximum value: 10)`
 
 `--help - Print usage info`
+```
 
 ***
 
@@ -35,7 +37,8 @@ ex.: node-sass style.scss style.css
 
 Variables in Sass work in a similar fashion to the those in any programming language, including principals such as data types and scope. When defining a variable we store inside it a certain value, which usually is something that will often reoccur in the CSS like a palette color, a font stack or the whole specs for a cool box-shadow.
 
-```$title-font: normal 24px/1.5 'Open Sans', sans-serif;
+```
+$title-font: normal 24px/1.5 'Open Sans', sans-serif;
 $cool-red: #F44336;
 $box-shadow-bottom-only: 0 2px 1px 0 rgba(0, 0, 0, 0.2);
 
@@ -49,4 +52,5 @@ div.container {
   background: #fff;
   width: 100%;
   box-shadow: $box-shadow-bottom-only;
-}```
+}
+```
