@@ -29,3 +29,15 @@ Evt. Passwort (Hash & Salt) falls eigene Implementation
    ]
 }
 ```
+
+## News
+```
+{
+   _id : ObjectId("534009e4d852427820000002"),
+   title : "WOD 08.12.2017/18:30",
+   content : "Wir trainieren alles!",
+   date : new Date("2016-05-18T16:00:00Z"),
+}
+```
+
+images?
