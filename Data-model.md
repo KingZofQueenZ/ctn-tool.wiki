@@ -1,5 +1,5 @@
 # Data model
-## Version 1 - 04.12.2017 - Timothy
+## Version 1 - 12.01.2018 - Timothy
 ## Users
 ```
 {
