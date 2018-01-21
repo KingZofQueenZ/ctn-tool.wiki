@@ -46,4 +46,27 @@ Evt. Passwort (Hash & Salt) falls eigene Implementation
 }
 ```
 
-images?
+## Test data 
+```
+db.users.insertMany([
+{
+  firstname: 'Max',
+  lastname: 'Muster',
+  phone: '0842221122',
+  mail: 'max@muster.ch'
+},
+{
+  firstname: 'Tim',
+  lastname: 'Muster',
+  phone: '8281122',
+  mail: 'tim@muster.ch'
+},
+{
+  firstname: 'Andreas',
+  lastname: 'Muster',
+  phone: '452322432',
+  mail: 'andreas@muster.ch'
+}
+])
+
+```
