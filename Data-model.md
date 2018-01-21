@@ -23,10 +23,16 @@ Evt. Passwort (Hash & Salt) falls eigene Implementation
    sign_in : new Date("2016-05-18T15:55:00Z"),
    sign_out : new Date("2016-05-18T14:00:00Z"),
    participant_ids : [
-      ObjectId("534009e4d852427820000002"),
-      ObjectId("534009e4d852427820000003"),
-      "Probetraining Lukas"
-   ]
+      "534009e4d852427820000002",
+      "534009e4d852427820000003"
+   ],
+   probetrainings: [
+       {
+          firstname: "Hans",
+          name: "Muster",
+          phone : "0791234567",
+       }
+    ]
 }
 ```
 
