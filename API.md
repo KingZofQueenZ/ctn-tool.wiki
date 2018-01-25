@@ -29,10 +29,15 @@ User created successfully
 ```
 + Error 500
 
-## PUT/users
+## PUT /users
 
 Updates a User with {_id} in the Database.
 
++ Preconditions
+```
+Is Authenticated: true,
+Is Admin: true OR Is User with {user-id}: true
+```
 + Request (application/json)
 ```
 {
