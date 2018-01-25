@@ -80,3 +80,23 @@ Is Admin: true
 ]
 ```
 + Error 500
+
+## GET /users/{user-id}
+
+Gets the users with {user-id} from the database. 
++ Preconditions
+```
+Is Authenticated: true,
+Is Admin: true OR Is User with {user-id}: true
+```
++ Response 200 (application/json)
+```
+    {
+        "firstname": "Test1",
+        "lastname": "Test1",
+        "phone": "01233344",
+        "email": "test.test@outlook.com"
+    }
+```
++ Error 500
++ Error 404 User not found, _id
