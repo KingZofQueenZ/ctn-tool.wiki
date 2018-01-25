@@ -27,8 +27,29 @@ Posts a new User to the Database.
 ```
 User created successfully
 ```
-
 + Error 500
+
+## PUT/users
+
+Updates a User with {_id} in the Database.
+
++ Request (application/json)
+```
+{
+    "_id": "5a697e8d3bd0091db802a302", //required
+    "firstname": "Hans", //optional
+    "lastname": "Muster", //optional
+    "phone": "01233344", //optional
+    "email": "hans.muster@outlook.com", //optional
+    "password": "1234" //optional
+}
+```
++ Response 200 (application/json)
+```
+User created successfully
+```
++ Error 500
+
 
 ## GET /users
 
@@ -57,3 +78,4 @@ Is Admin: true
     }
 ]
 ```
++ Error 500
