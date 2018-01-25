@@ -46,9 +46,10 @@ Updates a User with {_id} in the Database.
 ```
 + Response 200 (application/json)
 ```
-User created successfully
+User updated successfully
 ```
 + Error 500
++ Error 404 User not found, _id
 
 
 ## GET /users
