@@ -23,18 +23,9 @@ Posts a new User to the Database.
     "password": "1234"
 }
 ```
-
-
 + Response 200 (application/json)
 ```
-{
-    "_id": "5a697e8d3bd0091db802a302",
-    "firstname": "Hans",
-    "lastname": "Muster",
-    "phone": "01233344",
-    "email": "hans.muster@outlook.com",
-    "__v": 0
-}
+User created successfully
 ```
 
 + Error 500
@@ -55,18 +46,14 @@ Is Admin: true
         "firstname": "Test1",
         "lastname": "Test1",
         "phone": "01233344",
-        "email": "test.test@outlook.com",
-        "password": "$2a$10$v76tqA8EWQ/apDrfJJRPM.yORlra0skVTLjxM1ohl1OO7eNFwqvXu",
-        "__v": 0
+        "email": "test.test@outlook.com"
     },
     {
         "_id": "5a6980063bd0091db802a303",
         "firstname": "Hans",
         "lastname": "Muster",
         "phone": "01233344",
-        "email": "hans.muster@outlook.com",
-        "password": "$2a$10$DmOQdHxrzDYXgvJkiwY4/.xlNLykgFEWl64ivDIykXhlOIagiAlkm",
-        "__v": 0
+        "email": "hans.muster@outlook.com"
     }
 ]
 ```
