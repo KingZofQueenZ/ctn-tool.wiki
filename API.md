@@ -8,10 +8,12 @@ Description of the API built for the Crossthenature-Tool.
 
 ...
 
-# Group Users 
+# Group - Users 
 ## GET /users
 
 Gets all the users which are stored in the database. 
++ Preconditions
+awd
 
 + Request (application/json)
 ```
