@@ -14,8 +14,8 @@ Description of the API built for the Crossthenature-Tool.
 Gets all the users which are stored in the database. 
 + Preconditions
 
-Is Authenticated: true,
-Is Admin: true
+1. Is Authenticated: true
+2. Is Admin: true
 
 + Request (application/json)
 ```
