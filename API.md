@@ -54,34 +54,6 @@ Authenticates a user and returns a valid token
 + Error 404 User not found, email
 + Error 401 User authentication failed, email
 
-## PUT /users/{user-id}
-
-Updates a User with {user-id} in the Database.
-
-+ Preconditions
-```
-Is Authenticated: true,
-Is Admin: true OR Is User with {user-id}: true
-```
-+ Request (application/json)
-```
-{
-    "_id": "5a697e8d3bd0091db802a302", //required
-    "firstname": "Hans", //optional
-    "lastname": "Muster", //optional
-    "phone": "01233344", //optional
-    "email": "hans.muster@outlook.com", //optional
-    "password": "1234" //optional
-}
-```
-+ Response 200 (plain/text)
-```
-User updated successfully
-```
-+ Error 500
-+ Error 404 User not found, _id
-
-
 ## GET /users
 
 Gets all the users which are stored in the database. 
@@ -130,6 +102,33 @@ Is Admin: true OR Is User with {user-id}: true
         "email": "test.test@outlook.com",
         "admin": false
     }
+```
++ Error 500
++ Error 404 User not found, _id
+
+## PUT /users/{user-id}
+
+Updates a User with {user-id} in the Database.
+
++ Preconditions
+```
+Is Authenticated: true,
+Is Admin: true OR Is User with {user-id}: true
+```
++ Request (application/json)
+```
+{
+    "_id": "5a697e8d3bd0091db802a302", //required
+    "firstname": "Hans", //optional
+    "lastname": "Muster", //optional
+    "phone": "01233344", //optional
+    "email": "hans.muster@outlook.com", //optional
+    "password": "1234" //optional
+}
+```
++ Response 200 (plain/text)
+```
+User updated successfully
 ```
 + Error 500
 + Error 404 User not found, _id
