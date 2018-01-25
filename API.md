@@ -23,7 +23,7 @@ Posts a new User to the Database.
     "password": "1234"
 }
 ```
-+ Response 200 (application/json)
++ Response 200 (plain/text)
 ```
 User created successfully
 ```
@@ -49,7 +49,7 @@ Is Admin: true OR Is User with {user-id}: true
     "password": "1234" //optional
 }
 ```
-+ Response 200 (application/json)
++ Response 200 (plain/text)
 ```
 User updated successfully
 ```
@@ -102,6 +102,21 @@ Is Admin: true OR Is User with {user-id}: true
         "phone": "01233344",
         "email": "test.test@outlook.com"
     }
+```
++ Error 500
++ Error 404 User not found, _id
+
+## DELETE /users/{user-id}
+
+Gets the users with {user-id} from the database. 
++ Preconditions
+```
+Is Authenticated: true,
+Is Admin: true
+```
++ Response 200  (plain/text)
+```
+User deleted successfully
 ```
 + Error 500
 + Error 404 User not found, _id
