@@ -29,9 +29,34 @@ User created successfully
 ```
 + Error 500
 
-## PUT /users
+## POST /users/authenticate
 
-Updates a User with {_id} in the Database.
+Authenticates a user and returns a valid token
+
++ Request (application/json)
+```
+{
+    "email": "hans.muster@outlook.com",
+    "password": "1234"
+}
+```
++ Response 200 (application/json)
+```
+{
+    "_id": "5a699bb366c857413c2ba211",
+    "email": "lauch.lauch@outlook.com",
+    "firstName": "Lauch",
+    "lastName": "Lauch",
+    "token": "eyJhbGciOiJIUzI1[...]T51A3TxpK6oArQc3NnBOI"
+}
+```
++ Error 500
++ Error 404 User not found, email
++ Error 401 User authentication failed, email
+
+## PUT /users/{user-id}
+
+Updates a User with {user-id} in the Database.
 
 + Preconditions
 ```
@@ -123,28 +148,3 @@ User deleted successfully
 ```
 + Error 500
 + Error 404 User not found, _id
-
-## POST /users/authenticate
-
-Authenticates a user and returns a valid token
-
-+ Request (application/json)
-```
-{
-    "email": "hans.muster@outlook.com",
-    "password": "1234"
-}
-```
-+ Response 200 (application/json)
-```
-{
-    "_id": "5a699bb366c857413c2ba211",
-    "email": "lauch.lauch@outlook.com",
-    "firstName": "Lauch",
-    "lastName": "Lauch",
-    "token": "eyJhbGciOiJIUzI1[...]T51A3TxpK6oArQc3NnBOI"
-}
-```
-+ Error 500
-+ Error 404 User not found, email
-+ Error 401 User authentication failed, email
