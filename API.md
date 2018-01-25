@@ -73,14 +73,16 @@ Is Admin: true
         "firstname": "Test1",
         "lastname": "Test1",
         "phone": "01233344",
-        "email": "test.test@outlook.com"
+        "email": "test.test@outlook.com",
+        "admin": true
     },
     {
         "_id": "5a6980063bd0091db802a303",
         "firstname": "Hans",
         "lastname": "Muster",
         "phone": "01233344",
-        "email": "hans.muster@outlook.com"
+        "email": "hans.muster@outlook.com",
+        "admin": false
     }
 ]
 ```
@@ -100,7 +102,8 @@ Is Admin: true OR Is User with {user-id}: true
         "firstname": "Test1",
         "lastname": "Test1",
         "phone": "01233344",
-        "email": "test.test@outlook.com"
+        "email": "test.test@outlook.com",
+        "admin": false
     }
 ```
 + Error 500
@@ -120,3 +123,28 @@ User deleted successfully
 ```
 + Error 500
 + Error 404 User not found, _id
+
+## POST /users/authenticate
+
+Authenticates a user and returns a valid token
+
++ Request (application/json)
+```
+{
+    "email": "hans.muster@outlook.com",
+    "password": "1234"
+}
+```
++ Response 200 (application/json)
+```
+{
+    "_id": "5a699bb366c857413c2ba211",
+    "email": "lauch.lauch@outlook.com",
+    "firstName": "Lauch",
+    "lastName": "Lauch",
+    "token": "eyJhbGciOiJIUzI1[...]T51A3TxpK6oArQc3NnBOI"
+}
+```
++ Error 500
++ Error 404 User not found, email
++ Error 401 User authentication failed, email
