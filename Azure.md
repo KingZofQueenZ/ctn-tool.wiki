@@ -5,12 +5,16 @@ Azure Portal -> Open Bash
 
 # Setup Azure Resource Group
 
-```az group create --name ctnTestResourceGroup --location "West Europe"```
+```
+az group create --name ctnTestResourceGroup --location "West Europe"
+```
 
 # DB
 
-```az cosmosdb create --name ctntestdb --resource-group ctnTestResourceGroup --kind MongoDB
-az cosmosdb list-key --name ctntestdb --resource-group ctnTestResourceGroup```
+```
+az cosmosdb create --name ctntestdb --resource-group ctnTestResourceGroup --kind MongoDB
+az cosmosdb list-key --name ctntestdb --resource-group ctnTestResourceGroup
+```
 
 # Deploy to Azure
 ```
